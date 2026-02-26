@@ -1,5 +1,6 @@
 import { Routes, Route} from "react-router-dom";
 import { HomePage } from "../pages";
+import { ProductsList } from "../pages/Products/ProductsList";
 
 
 export const AllRoutes = () => {
@@ -7,6 +8,7 @@ export const AllRoutes = () => {
     <>
         <Routes>
             <Route path="/" element={<HomePage/>} />
+            <Route path="/products" element={<ProductsList />} />
         </Routes>
     </>
   )
