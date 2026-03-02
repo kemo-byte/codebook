@@ -6,8 +6,6 @@ export const Search = ({setSearchSection}) => {
   const searchRef = useRef();
 
   const handleSearch = (event) => {
-    console.log(searchRef.current.value);
-    
     event.preventDefault();
     setSearchSection(false);
     navigate(`/products?q=${searchRef.current.value}`);
