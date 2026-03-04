@@ -7,20 +7,21 @@ import { DropdownLoggedOut, DropdownLoggedIn } from "../index";
 export const Header = () => {
   const [darkMode, setDarkMode] = useState(JSON.parse(localStorage.getItem("darkMode")) || false);
   const [searchSection, setSearchSection] = useState(false);
-  const [dropdown, setDropdown] = useState(false);
+  const [dropdown, setDropdown] = useState(JSON.parse(localStorage.getItem("dropdown")) || false);
 
   useEffect(() => {
     localStorage.setItem("darkMode", JSON.stringify(darkMode));
+    localStorage.setItem("dropdown", JSON.stringify(dropdown));
     
     if(darkMode){
       document.documentElement.classList.add("dark");
     } else {
       document.documentElement.classList.remove("dark");
     }
-  }, [darkMode]);
+  }, [darkMode,dropdown]);
 
   return (
-    <header>      
+    <header >      
       <nav className="bg-white dark:bg-gray-900">
           <div className="border-b border-slate-200 dark:border-b-0 flex flex-wrap justify-between items-center mx-auto max-w-screen-xl px-4 md:px-6 py-3">
               <Link to="/" className="flex items-center">
