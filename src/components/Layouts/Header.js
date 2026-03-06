@@ -21,7 +21,7 @@ export const Header = () => {
   }, [darkMode,dropdown]);
 
   return (
-    <header >      
+    <header>      
       <nav className="bg-white dark:bg-gray-900">
           <div className="border-b border-slate-200 dark:border-b-0 flex flex-wrap justify-between items-center mx-auto max-w-screen-xl px-4 md:px-6 py-3">
               <Link to="/" className="flex items-center">
