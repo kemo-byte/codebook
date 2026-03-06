@@ -7,18 +7,17 @@ import { DropdownLoggedOut, DropdownLoggedIn } from "../index";
 export const Header = () => {
   const [darkMode, setDarkMode] = useState(JSON.parse(localStorage.getItem("darkMode")) || false);
   const [searchSection, setSearchSection] = useState(false);
-  const [dropdown, setDropdown] = useState(JSON.parse(localStorage.getItem("dropdown")) || false);
+  const [dropdown, setDropdown] = useState(false);
 
   useEffect(() => {
     localStorage.setItem("darkMode", JSON.stringify(darkMode));
-    localStorage.setItem("dropdown", JSON.stringify(dropdown));
     
     if(darkMode){
       document.documentElement.classList.add("dark");
     } else {
       document.documentElement.classList.remove("dark");
     }
-  }, [darkMode,dropdown]);
+  }, [darkMode]);
 
   return (
     <header>      

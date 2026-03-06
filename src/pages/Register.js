@@ -1,3 +1,6 @@
+import { Navigate } from "react-router-dom";
+import { toast } from "react-toastify";
+
 export const Register = () => {
   async function handleRegister(event){
     event.preventDefault();
@@ -14,7 +17,7 @@ export const Register = () => {
 
     const response = await fetch("http://localhost:8000/register", requestOptions);
     const data = await response.json()
-    console.log(data);
+    data.accessToken ? Navigate('/products') : toast.error(data);
   }
 
   return (
