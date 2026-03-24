@@ -435,6 +435,12 @@
       "password": "$2a$10$LCfKKQ.i1EiAquDD6BK4n.l7yQenOZ7VqFZg/y9lMyHl3UgeD0NBq",
       "name": "sadfasdf",
       "id": 3
+    },
+    {
+      "email": "kemokafu@gmail.com",
+      "password": "$2a$10$xYUwCbedF8PyZWcSmgInJulJJOB/wevAPRHiAjUdGpVFJ06rlQYnO",
+      "name": "kemo",
+      "id": 4
     }
   ]
 }
